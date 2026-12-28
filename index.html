@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090e1c">
+  <title>CultoPlay — Projeção para cultos</title>
+  <link rel="icon" href="cultoplay.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap nav">
+      <a class="brand" href="#inicio"><img src="cultoplay.png" alt=""><span>CultoPlay</span></a>
+      <nav aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#instalacao">Como instalar</a>
+      </nav>
+    </div>
+  </header>
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="intro">
+        <div class="eyebrow"><span class="dot"></span> CULTOPLAY PARA WINDOWS</div>
+        <h1>Seu culto em <span>tela grande.</span></h1>
+        <p>Organize letras, vídeos e imagens em um só lugar. Prepare a projeção e acompanhe cada momento do culto.</p>
+        <div class="actions">
+          <a class="download" id="download" href="https://drive.google.com/drive/folders/1RdIE5C062fAtuUyeuxNX_9X7DikjvDJR?usp=sharing" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4"/></svg>
+            <span id="download-label">Abrir pasta do Drive</span>
+          </a>
+          <a class="secondary" href="#instalacao">Como instalar <span>→</span></a>
+        </div>
+        <div class="release" id="release" aria-live="polite"><span class="pulse"></span> Consultando versão no Drive…</div>
+      </div>
+      <div class="visual" aria-label="Ilustração da interface de projeção">
+        <div class="orb"></div>
+        <div class="window">
+          <div class="windowbar"><i></i><i></i><i></i><span>CultoPlay · Projeção</span></div>
+          <div class="screen"><div class="screen-lines"></div><div class="screen-text"><small>PROJEÇÃO AO VIVO</small><strong>CultoPlay</strong><span>Pronto para apresentar</span></div></div>
+          <div class="toolbar"><b>▶</b><span class="track"></span><span>▣</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="recursos" class="section">
+      <div class="wrap">
+        <div class="section-tag">RECURSOS</div>
+        <h2>Tudo para a apresentação</h2>
+        <div class="cards">
+          <article><div class="symbol">♫</div><h3>Letras</h3><p>Organize músicas e prepare os trechos para projetar.</p></article>
+          <article><div class="symbol">▣</div><h3>Mídia</h3><p>Use vídeos, imagens e fundos na apresentação.</p></article>
+          <article><div class="symbol">▤</div><h3>Projeção</h3><p>Controle o conteúdo exibido durante o culto.</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="instalacao" class="wrap install">
+      <div class="section-tag">WINDOWS</div>
+      <h2>Como instalar</h2>
+      <ol><li>Baixe o instalador pelo botão acima.</li><li>Abra o arquivo CultoPlay-Setup.exe.</li><li>Escolha a pasta e siga as instruções.</li></ol>
+      <p>O CultoPlay precisa do Java JDK para funcionar.</p>
+      <a class="secondary" href="https://drive.google.com/drive/folders/1RdIE5C062fAtuUyeuxNX_9X7DikjvDJR?usp=sharing" target="_blank" rel="noopener">Abrir pasta do Drive ↗</a>
+    </section>
+  </main>
+  <footer><div class="wrap">CultoPlay <span>© <span id="year"></span> · Todos os direitos reservados.</span></div></footer>
+</body>
+</html>
